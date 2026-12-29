@@ -1,6 +1,6 @@
 {
- "versionCode": 6,
- "versionName": "0.4.0",
+ "versionCode": 7,
+ "versionName": "0.4.1",
  "apk": "https://raw.githubusercontent.com/zeljkokajtez/zeljko-parking-podaci/main/app/Zeljko-parking.apk",
- "notes": "Ažuriranje aplikacije iz same aplikacije."
+ "notes": "Pronađena zona se odmah obeležava. Novi Sad: zona se prepoznaje po ulici."
 }
