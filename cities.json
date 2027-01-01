@@ -1,36 +1,37 @@
 {
- "version": 3,
- "updated": "2026-12-29",
+ "version": 4,
+ "updated": "2027-01-01",
+ "note": "Aleksinac: novi SMS brojevi. Nove cene u Vršcu, Pirotu, Loznici, Smederevu i još nekoliko gradova.",
  "cities": [
   {
    "name": "Aleksinac",
    "lat": 43.541,
    "lon": 21.707,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "novi SMS brojevi od 1. februara 2026: aleksinacke.rs (obaveštenje JKP Komunalne usluge); cene nepotvrđene",
    "zones": [
     {
-     "name": "Zona 1",
-     "sms": "7181",
+     "name": "Crvena zona",
+     "sms": "8181",
      "kind": "sat",
      "price": "35 din/h",
      "maxMinutes": 120
     },
     {
-     "name": "Zona 2",
-     "sms": "7182",
+     "name": "Zelena zona",
+     "sms": "8182",
      "kind": "sat",
      "price": "30 din/h"
     },
     {
-     "name": "Celodnevna zona 1",
-     "sms": "7183",
+     "name": "Dnevna crvena zona",
+     "sms": "8183",
      "kind": "dan",
      "price": "300 din"
     },
     {
-     "name": "Celodnevna zona 2",
-     "sms": "7184",
+     "name": "Dnevna zelena zona",
+     "sms": "8184",
      "kind": "dan",
      "price": "200 din"
     }
@@ -49,23 +50,23 @@
    "lat": 44.307,
    "lon": 20.56,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "brojevi i trajanje: jkpzelenilo.rs (zvanični sajt, januar 2027); cene iz 2023, nepotvrđene",
    "zones": [
     {
-     "name": "Zona I",
+     "name": "Zona I (crvena)",
      "sms": "9341",
      "kind": "sat",
-     "price": "50 din/h",
-     "maxMinutes": 120
+     "price": "50 din prvi sat, 62 din drugi",
+     "maxMinutes": 180
     },
     {
-     "name": "Zona II",
+     "name": "Zona II (žuta)",
      "sms": "9342",
      "kind": "sat",
      "price": "36 din/h"
     },
     {
-     "name": "Zona III",
+     "name": "Zona III (zelena)",
      "sms": "9344",
      "kind": "sat",
      "price": "55 din/h"
@@ -82,7 +83,8 @@
      "kind": "dan",
      "price": "250 din"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–14"
   },
   {
    "name": "Arilje",
@@ -115,8 +117,8 @@
    "name": "Bajina Bašta",
    "lat": 43.971,
    "lon": 19.567,
-   "status": "nepotvrđen",
-   "source": "prviportal.net, 2021",
+   "status": "proveren",
+   "source": "bbterm.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "Zona 1 (crvena)",
@@ -137,7 +139,8 @@
      "kind": "dan",
      "price": "120 din"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–20, subotom 07–14"
   },
   {
    "name": "Bačka Palanka",
@@ -276,7 +279,7 @@
    "lat": 42.461,
    "lon": 21.767,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "zona II: bujanovacke.co.rs (jun 2026); ostalo: izvornikod.com (nepotvrđeno)",
    "zones": [
     {
      "name": "Zona I",
@@ -287,7 +290,8 @@
     {
      "name": "Zona II",
      "sms": "9072",
-     "kind": "sat"
+     "kind": "sat",
+     "price": "40 din/h"
     },
     {
      "name": "Dnevna zona I",
@@ -306,7 +310,7 @@
    "lat": 43.8914,
    "lon": 20.3497,
    "status": "proveren",
-   "source": "2026 (eparkiranje.com)",
+   "source": "parkingcacak.co.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "Ekstra zona",
@@ -369,22 +373,43 @@
    "name": "Gornji Milanovac",
    "lat": 44.024,
    "lon": 20.461,
-   "status": "bez brojeva",
-   "source": null,
-   "zones": []
+   "status": "nepotvrđen",
+   "source": "jp-gm.org (zvanični sajt, januar 2027; brojevi objavljeni 2018, cene nisu navedene)",
+   "zones": [
+    {
+     "name": "Ekstra zona",
+     "sms": "7320",
+     "kind": "sat"
+    },
+    {
+     "name": "I zona",
+     "sms": "7321",
+     "kind": "sat"
+    },
+    {
+     "name": "II zona",
+     "sms": "7322",
+     "kind": "sat"
+    },
+    {
+     "name": "Dnevna karta",
+     "sms": "7325",
+     "kind": "dan"
+    }
+   ]
   },
   {
    "name": "Inđija",
    "lat": 45.048,
    "lon": 20.082,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "cena SMS karte: inmedija.rs (od 1. aprila 2026); SMS brojevi: izvornikod.com (nepotvrđeni)",
    "zones": [
     {
      "name": "I zona",
      "sms": "9221",
      "kind": "sat",
-     "price": "35 din/h"
+     "price": "49 din/h"
     },
     {
      "name": "II zona",
@@ -392,7 +417,8 @@
      "kind": "sat",
      "price": "35 din / 2 h"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–14"
   },
   {
    "name": "Ivanjica",
@@ -414,13 +440,13 @@
    "lat": 43.977,
    "lon": 21.261,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "parkingjagodina.co.rs i b92.net (cene od novembra 2023); na sajtu stoje i drugi SMS brojevi, 9501 i 9502",
    "zones": [
     {
      "name": "I zona",
      "sms": "3501",
      "kind": "sat",
-     "price": "50 din/h"
+     "price": "50 din prvi sat, pa 84 din/h"
     },
     {
      "name": "II zona",
@@ -428,14 +454,15 @@
      "kind": "sat",
      "price": "42 din/h"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–14"
   },
   {
    "name": "Kikinda",
    "lat": 45.829,
    "lon": 20.465,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "jpkikinda.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "I zona",
@@ -454,8 +481,15 @@
      "sms": "9233",
      "kind": "dan",
      "price": "150 din"
+    },
+    {
+     "name": "Parking Lidl (posle 90 min)",
+     "sms": "9230",
+     "kind": "dan",
+     "price": "150 din"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–15"
   },
   {
    "name": "Knjaževac",
@@ -488,9 +522,20 @@
    "name": "Kopaonik",
    "lat": 43.285,
    "lon": 20.808,
-   "status": "bez brojeva",
-   "source": null,
-   "zones": []
+   "status": "nepotvrđen",
+   "source": "konaci119.rs (januar 2027); cene se razlikuju po izvorima",
+   "zones": [
+    {
+     "name": "Satna karta",
+     "sms": "9464",
+     "kind": "sat"
+    },
+    {
+     "name": "Dnevna karta",
+     "sms": "9465",
+     "kind": "dan"
+    }
+   ]
   },
   {
    "name": "Kovin",
@@ -505,23 +550,23 @@
    "lat": 44.0128,
    "lon": 20.9114,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "kragujevcani.rs (decembar 2026, cene od 1. juna 2026)",
    "zones": [
     {
-     "name": "Zona 0",
+     "name": "Zona 0 (crvena)",
      "sms": "8340",
      "kind": "sat",
-     "price": "70 din/h",
-     "maxMinutes": 180
+     "price": "70 din prvi sat, 140 din drugi",
+     "maxMinutes": 120
     },
     {
-     "name": "Zona 1",
+     "name": "Zona 1 (žuta)",
      "sms": "8341",
      "kind": "sat",
      "price": "60 din/h"
     },
     {
-     "name": "Zona 2",
+     "name": "Zona 2 (zelena)",
      "sms": "8342",
      "kind": "sat",
      "price": "50 din/h"
@@ -530,13 +575,13 @@
      "name": "Dnevna zona 1",
      "sms": "8343",
      "kind": "dan",
-     "price": "135 din"
+     "price": "180 din"
     },
     {
      "name": "Dnevna zona 2",
      "sms": "8344",
      "kind": "dan",
-     "price": "105 din"
+     "price": "150 din"
     }
    ]
   },
@@ -568,66 +613,68 @@
    "name": "Kruševac",
    "lat": 43.58,
    "lon": 21.334,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "poslovnicentar.co.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
-     "name": "Ekstra zona",
+     "name": "Ekstra zona (crvena)",
      "sms": "9371",
      "kind": "sat",
-     "price": "60 din/h",
+     "price": "60 din prvi sat, 100 din drugi",
      "maxMinutes": 120
     },
     {
-     "name": "I zona",
+     "name": "I zona (žuta)",
      "sms": "9372",
      "kind": "sat",
      "price": "40 din/h"
     },
     {
-     "name": "II zona",
+     "name": "II zona (zelena)",
      "sms": "9373",
      "kind": "sat",
-     "price": "10 din/h"
+     "price": "10 din prvi sat, 25 drugi, 35 treći",
+     "maxMinutes": 180
     },
     {
-     "name": "Dnevna karta (sve zone)",
+     "name": "Dnevna karta (samo I zona)",
      "sms": "9370",
      "kind": "dan",
      "price": "150 din"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–14"
   },
   {
    "name": "Kuršumlija",
    "lat": 43.14,
    "lon": 21.273,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "jpugkursumlija.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "Zona 1",
      "sms": "9971",
      "kind": "sat",
-     "price": "30 din/h"
+     "price": "40 din/h"
     },
     {
      "name": "Zona 2",
      "sms": "9972",
      "kind": "sat",
-     "price": "25 din/h"
+     "price": "35 din/h"
     },
     {
      "name": "Dnevna zona 1",
      "sms": "9970",
      "kind": "dan",
-     "price": "180 din"
+     "price": "280 din"
     },
     {
      "name": "Dnevna zona 2",
      "sms": "9973",
      "kind": "dan",
-     "price": "140 din"
+     "price": "245 din"
     }
    ]
   },
@@ -690,26 +737,32 @@
    "name": "Loznica",
    "lat": 44.534,
    "lon": 19.226,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "parkingloznica.rs (zvanični sajt, januar 2027); zelena zona: kurir.rs 2026",
    "zones": [
     {
-     "name": "I zona",
+     "name": "I zona (crvena)",
      "sms": "9051",
      "kind": "sat",
-     "price": "46 din/h"
+     "price": "54 din/h"
     },
     {
-     "name": "II zona",
+     "name": "II zona (plava)",
      "sms": "9052",
      "kind": "sat",
-     "price": "30 din/h"
+     "price": "40 din/h"
     },
     {
-     "name": "Dnevna (obe zone)",
+     "name": "Dnevna (II i III zona)",
      "sms": "9050",
      "kind": "dan",
-     "price": "144 din"
+     "price": "200 din"
+    },
+    {
+     "name": "III zona (zelena)",
+     "sms": "9053",
+     "kind": "sat",
+     "price": "24 din/h"
     }
    ]
   },
@@ -717,29 +770,30 @@
    "name": "Mladenovac",
    "lat": 44.437,
    "lon": 20.693,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "parkingmladenovac.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
-     "name": "Zona I",
+     "name": "Zona I (crvena)",
      "sms": "9821",
      "kind": "sat",
-     "price": "48 din/h",
-     "maxMinutes": 120
+     "price": "55 din/h, treći sat 96 din",
+     "maxMinutes": 180
     },
     {
-     "name": "Zona II",
+     "name": "Zona II (žuta)",
      "sms": "9822",
      "kind": "sat",
-     "price": "30 din/h"
+     "price": "40 din/h"
     },
     {
      "name": "Celodnevna zona II",
      "sms": "9820",
      "kind": "dan",
-     "price": "210 din"
+     "price": "250 din"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–20, subotom 07–14"
   },
   {
    "name": "Negotin",
@@ -778,7 +832,7 @@
    "lat": 43.3209,
    "lon": 21.8958,
    "status": "proveren",
-   "source": "2026 (eparkiranje.com)",
+   "source": "nisparking.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "Ekstra zona (žuta)",
@@ -791,7 +845,7 @@
      "name": "I zona (crvena)",
      "sms": "9181",
      "kind": "sat",
-     "price": "70 din prvi sat",
+     "price": "70 din prvi sat, 210 din drugi",
      "maxMinutes": 120
     },
     {
@@ -821,24 +875,26 @@
    "lat": 43.137,
    "lon": 20.512,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "cene: sandzacke.rs (odluka Skupštine grada, mart 2025); SMS brojevi: izvornikod.com (nepotvrđeni)",
    "zones": [
     {
      "name": "Zona I",
      "sms": "8631",
      "kind": "sat",
-     "price": "50 din/h",
+     "price": "70 din/h",
      "maxMinutes": 120
     },
     {
      "name": "Zona II",
      "sms": "8632",
-     "kind": "sat"
+     "kind": "sat",
+     "price": "60 din/h"
     },
     {
      "name": "Dnevna zona II",
      "sms": "8634",
-     "kind": "dan"
+     "kind": "dan",
+     "price": "230 din"
     }
    ]
   },
@@ -847,7 +903,7 @@
    "lat": 45.2671,
    "lon": 19.8335,
    "status": "proveren",
-   "source": "parkingns.rs (zvanični sajt, cene i spisak ulica decembar 2026)",
+   "source": "parkingns.rs (zvanični sajt, cene i brojevi januar 2027; spisak ulica decembar 2026)",
    "zones": [
     {
      "name": "Ekstra zona",
@@ -1065,22 +1121,26 @@
     {
      "name": "Štrand (sezonski, do 1. oktobra)",
      "sms": "8213",
-     "kind": "sat"
+     "kind": "dan",
+     "price": "35 din (bez obzira na trajanje)"
     },
     {
      "name": "Najlon pijaca",
      "sms": "8214",
-     "kind": "sat"
+     "kind": "dan",
+     "price": "80 din (bez obzira na trajanje)"
     },
     {
      "name": "Dnevna karta (određena parkirališta)",
      "sms": "8215",
-     "kind": "dan"
+     "kind": "dan",
+     "price": "95 din"
     },
     {
      "name": "Povremeno parkiranje (sajam, događaji)",
      "sms": "8288",
-     "kind": "sat"
+     "kind": "dan",
+     "price": "250 din/dan"
     }
    ],
    "hours": "Radnim danom 07–21, subotom 07–14"
@@ -1090,20 +1150,20 @@
    "lat": 44.655,
    "lon": 20.2,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "cene po satu: b92.net (maj 2026); dnevna karta nepotvrđena",
    "zones": [
     {
-     "name": "Zona I",
+     "name": "Zona I (crvena)",
      "sms": "9871",
      "kind": "sat",
-     "price": "45 din/h",
+     "price": "60 din/h",
      "maxMinutes": 120
     },
     {
-     "name": "Zona II",
+     "name": "Zona II (žuta)",
      "sms": "9872",
      "kind": "sat",
-     "price": "45 din/h"
+     "price": "50 din/h"
     },
     {
      "name": "Dnevna zona II",
@@ -1153,35 +1213,38 @@
    "name": "Paraćin",
    "lat": 43.861,
    "lon": 21.408,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "paracin.rs (zvanični sajt opštine, januar 2027)",
    "zones": [
     {
      "name": "Prva zona",
      "sms": "9351",
      "kind": "sat",
-     "price": "40 din/h"
+     "price": "50 din/h"
     },
     {
      "name": "Druga zona",
      "sms": "9352",
      "kind": "sat",
-     "price": "30 din/h"
+     "price": "40 din/h"
     },
     {
      "name": "Dnevna prva zona",
      "sms": "9350",
-     "kind": "dan"
+     "kind": "dan",
+     "price": "170 din"
     },
     {
      "name": "Dnevna druga zona",
      "sms": "9354",
-     "kind": "dan"
+     "kind": "dan",
+     "price": "120 din"
     },
     {
      "name": "Dnevna treća zona",
      "sms": "9353",
-     "kind": "dan"
+     "kind": "dan",
+     "price": "50 din"
     }
    ]
   },
@@ -1210,62 +1273,80 @@
    "name": "Pirot",
    "lat": 43.1531,
    "lon": 22.5861,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "komunalacpirot.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "Ekstra zona",
      "sms": "9104",
      "kind": "sat",
-     "price": "52 din/h"
+     "price": "70 din/h",
+     "maxMinutes": 120
     },
     {
      "name": "Zona 1 (crvena)",
      "sms": "9101",
      "kind": "sat",
-     "price": "45 din/h"
+     "price": "55 din/h",
+     "maxMinutes": 120
     },
     {
      "name": "Zona 2 (zelena)",
      "sms": "9102",
      "kind": "sat",
-     "price": "37 din/h"
+     "price": "46 din/h"
     },
     {
      "name": "Dnevna zona 2",
      "sms": "9103",
      "kind": "dan",
-     "price": "178 din"
+     "price": "220 din"
     },
     {
-     "name": "Dnevna (obe zone)",
+     "name": "Dnevna zona 1",
      "sms": "9100",
      "kind": "dan",
-     "price": "178 din"
+     "price": "250 din"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–14"
   },
   {
    "name": "Požarevac",
    "lat": 44.62,
    "lon": 21.183,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "pozarevacput.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
-     "name": "Zona I",
+     "name": "Zona I (crvena)",
      "sms": "8121",
      "kind": "sat",
-     "price": "50 din/h",
+     "price": "50 din prvi sat, pa 80 din/h",
      "maxMinutes": 180
     },
     {
-     "name": "Zona II",
+     "name": "Zona II (žuta)",
      "sms": "8122",
      "kind": "sat",
      "price": "30 din/h"
+    },
+    {
+     "name": "Zona B (ljubičasta)",
+     "sms": "8123",
+     "kind": "sat",
+     "price": "60 din/h",
+     "maxMinutes": 120
+    },
+    {
+     "name": "Ekstra zona B (narandžasta)",
+     "sms": "8124",
+     "kind": "sat",
+     "price": "100 din/h",
+     "maxMinutes": 120
     }
-   ]
+   ],
+   "hours": "Radnim danom 08–20, subotom 08–14"
   },
   {
    "name": "Prijepolje",
@@ -1280,22 +1361,24 @@
    "lat": 43.234,
    "lon": 21.588,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "trajanje i vreme naplate: eparkiranje.com (septembar 2026); cene iz juna 2023, nepotvrđene",
    "zones": [
     {
      "name": "Ekstra zona",
      "sms": "9270",
      "kind": "sat",
-     "price": "70 din/h"
+     "price": "70 din/h",
+     "maxMinutes": 120
     },
     {
      "name": "1. zona",
      "sms": "9271",
      "kind": "sat",
      "price": "41 din/h",
-     "maxMinutes": 120
+     "maxMinutes": 180
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–15"
   },
   {
    "name": "Ruma",
@@ -1334,34 +1417,34 @@
    "name": "Smederevo",
    "lat": 44.6653,
    "lon": 20.9275,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "parkingsd.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "I zona (crvena)",
      "sms": "8661",
      "kind": "sat",
-     "price": "53 din/h",
+     "price": "66 din prvi sat, 120 din drugi",
      "maxMinutes": 120
     },
     {
      "name": "II zona (žuta)",
      "sms": "8662",
      "kind": "sat",
-     "price": "44 din/h",
+     "price": "54 din/h",
      "maxMinutes": 240
     },
     {
      "name": "III zona (zelena)",
      "sms": "8663",
      "kind": "sat",
-     "price": "35 din/h"
+     "price": "42 din/h"
     },
     {
      "name": "Dnevna III zona",
      "sms": "8664",
      "kind": "dan",
-     "price": "170 din"
+     "price": "204 din"
     }
    ]
   },
@@ -1426,32 +1509,32 @@
    "lat": 45.774,
    "lon": 19.112,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "parkingsombor.co.rs (zvanični sajt, januar 2027); broj i cena dnevne karte za sve zone nepotvrđeni",
    "zones": [
     {
      "name": "Ekstra zona",
      "sms": "9250",
      "kind": "sat",
-     "price": "58 din/h",
+     "price": "65 din/h",
      "maxMinutes": 120
     },
     {
      "name": "Zona I",
      "sms": "9251",
      "kind": "sat",
-     "price": "49,5 din/h"
+     "price": "55 din/h"
     },
     {
      "name": "Zona II",
      "sms": "9252",
      "kind": "sat",
-     "price": "34 din/h"
+     "price": "45 din/h"
     },
     {
      "name": "Dnevna zona III",
      "sms": "9253",
      "kind": "dan",
-     "price": "69,5 din"
+     "price": "90 din"
     },
     {
      "name": "Dnevna zone I, II, III",
@@ -1459,36 +1542,54 @@
      "kind": "dan",
      "price": "223 din"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–20, subotom 07–13 (III zona radnim danom 07–15)"
   },
   {
    "name": "Sremska Mitrovica",
    "lat": 44.976,
    "lon": 19.612,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "komunalije.co.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
-     "name": "Zona I",
+     "name": "Zona I (crvena)",
      "sms": "8221",
      "kind": "sat",
-     "price": "60 din/h",
-     "maxMinutes": 120
+     "price": "60 din/h"
     },
     {
-     "name": "Zona II",
+     "name": "Zona II (zelena)",
      "sms": "8222",
      "kind": "sat",
-     "price": "45 din/h",
-     "maxMinutes": 120
+     "price": "45 din/h"
     },
     {
-     "name": "Zona III",
+     "name": "Zona III (žuta)",
      "sms": "8223",
      "kind": "sat",
      "price": "45 din/h"
+    },
+    {
+     "name": "Dnevna zona I",
+     "sms": "8224",
+     "kind": "dan",
+     "price": "300 din"
+    },
+    {
+     "name": "Dnevna zona II",
+     "sms": "8225",
+     "kind": "dan",
+     "price": "140 din"
+    },
+    {
+     "name": "Dnevna zona III",
+     "sms": "8226",
+     "kind": "dan",
+     "price": "140 din"
     }
-   ]
+   ],
+   "hours": "Zona I radnim danom 07–19, zona II 07–14, subotom 07–14"
   },
   {
    "name": "Sremski Karlovci",
@@ -1516,7 +1617,7 @@
    "lat": 44.985,
    "lon": 20.161,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "izvornikod.com (cene mogu biti zastarele); brojevi 8202 i 8203: rtvstarapazova.rs (jun 2025)",
    "zones": [
     {
      "name": "Ekstra zona",
@@ -1529,6 +1630,11 @@
      "sms": "8202",
      "kind": "sat",
      "price": "25 din/h"
+    },
+    {
+     "name": "Dnevna crvena zona",
+     "sms": "8203",
+     "kind": "dan"
     }
    ]
   },
@@ -1537,7 +1643,7 @@
    "lat": 46.1003,
    "lon": 19.6658,
    "status": "proveren",
-   "source": "suparking.rs",
+   "source": "suparking.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "I zona (crvena)",
@@ -1636,8 +1742,8 @@
    "name": "Šabac",
    "lat": 44.749,
    "lon": 19.69,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "parkingsabac.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "Crvena zona",
@@ -1765,34 +1871,43 @@
    "name": "Ub",
    "lat": 44.456,
    "lon": 20.074,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "djunis.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
-     "name": "Zona I",
+     "name": "Zona I (crvena)",
      "sms": "9041",
      "kind": "sat",
-     "price": "40 din/h"
+     "price": "50 din/h",
+     "maxMinutes": 120
     },
     {
-     "name": "Zona II",
+     "name": "Zona II (žuta)",
      "sms": "9042",
      "kind": "sat",
-     "price": "25 din/h"
+     "price": "40 din/h"
     },
     {
      "name": "Dnevna zona II",
      "sms": "9040",
      "kind": "dan"
+    },
+    {
+     "name": "Ekstra zona (plava)",
+     "sms": "9043",
+     "kind": "sat",
+     "price": "100 din/h",
+     "maxMinutes": 120
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–19, subotom 07–12"
   },
   {
    "name": "Užice",
    "lat": 43.858,
    "lon": 19.843,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "uzice.rs (zvanični sajt grada, januar 2027)",
    "zones": [
     {
      "name": "Zona I",
@@ -1813,7 +1928,8 @@
      "kind": "dan",
      "price": "150 din"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–20, subotom 07–14"
   },
   {
    "name": "Valjevo",
@@ -1847,36 +1963,54 @@
    "lat": 44.764,
    "lon": 21.519,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "jkpdunav.com (zvanični sajt, januar 2027); cene važe od 2023, moguća kasnija izmena",
    "zones": [
     {
      "name": "Crvena zona",
      "sms": "8821",
      "kind": "sat",
      "price": "45 din/h"
+    },
+    {
+     "name": "Dnevna karta",
+     "sms": "8822",
+     "kind": "dan",
+     "price": "250 din"
+    },
+    {
+     "name": "Srebrno jezero",
+     "sms": "8825",
+     "kind": "sat",
+     "price": "45 din/h"
+    },
+    {
+     "name": "Srebrno jezero (dnevna)",
+     "sms": "8826",
+     "kind": "dan",
+     "price": "250 din"
     }
-   ]
+   ],
+   "hours": "Grad: radnim danom 08–15, subotom 08–13; Srebrno jezero: svakog dana 10–17"
   },
   {
    "name": "Vranje",
    "lat": 42.551,
    "lon": 21.9,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "status": "proveren",
+   "source": "parkingvranje.rs (zvanični sajt, januar 2027)",
    "zones": [
     {
      "name": "Ekstra zona",
      "sms": "9174",
      "kind": "sat",
-     "price": "40 din/h",
+     "price": "40 din prvi sat, 50 din drugi",
      "maxMinutes": 120
     },
     {
      "name": "Crvena zona",
      "sms": "9171",
      "kind": "sat",
-     "price": "40 din/h",
-     "maxMinutes": 120
+     "price": "40 din prvi sat, 50 din drugi"
     },
     {
      "name": "Žuta zona",
@@ -1896,115 +2030,147 @@
      "kind": "dan",
      "price": "150 din"
     }
-   ]
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–14"
   },
   {
    "name": "Vrbas",
    "lat": 45.571,
    "lon": 19.64,
-   "status": "bez brojeva",
-   "source": null,
-   "zones": []
-  },
-  {
-   "name": "Vrnjačka Banja",
-   "lat": 43.623,
-   "lon": 20.896,
    "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
+   "source": "okonas.info (2023) i rtv.rs (brojevi, oktobar 2025); cene mogu biti zastarele",
    "zones": [
     {
-     "name": "Ekstra zona",
-     "sms": "9630",
+     "name": "Žuta zona",
+     "sms": "8301",
      "kind": "sat",
-     "price": "45 din/h"
+     "price": "50 din/h"
     },
     {
-     "name": "Crvena zona",
-     "sms": "9631",
-     "kind": "sat",
-     "price": "40 din/h"
-    },
-    {
-     "name": "Zelena zona",
-     "sms": "9632",
-     "kind": "sat"
-    },
-    {
-     "name": "Dnevna crvena",
-     "sms": "9633",
-     "kind": "dan",
-     "price": "155 din"
-    },
-    {
-     "name": "Dnevna zelena",
-     "sms": "9634",
-     "kind": "dan",
-     "price": "155 din"
-    }
-   ]
-  },
-  {
-   "name": "Vršac",
-   "lat": 45.117,
-   "lon": 21.303,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
-   "zones": [
-    {
-     "name": "I zona",
-     "sms": "8131",
-     "kind": "sat",
-     "price": "45 din/h"
-    },
-    {
-     "name": "II zona",
-     "sms": "8132",
+     "name": "Plava zona",
+     "sms": "8302",
      "kind": "sat",
      "price": "35 din/h"
-    }
-   ]
-  },
-  {
-   "name": "Zaječar",
-   "lat": 43.904,
-   "lon": 22.264,
-   "status": "nepotvrđen",
-   "source": "izvornikod.com (javna baza SMS brojeva, provereno decembar 2026; cene mogu biti zastarele)",
-   "zones": [
-    {
-     "name": "Zona I",
-     "sms": "9191",
-     "kind": "sat",
-     "price": "50 din/h",
-     "maxMinutes": 120
     },
     {
-     "name": "Zona II",
-     "sms": "9192",
-     "kind": "sat",
-     "price": "40 din/h"
-    },
-    {
-     "name": "Dnevna zona I",
-     "sms": "9194",
-     "kind": "dan",
-     "price": "220 din"
-    },
-    {
-     "name": "Dnevna zona II",
-     "sms": "9193",
+     "name": "Dnevna plava zona",
+     "sms": "8303",
      "kind": "dan",
      "price": "120 din"
     }
    ]
   },
   {
+   "name": "Vrnjačka Banja",
+   "lat": 43.623,
+   "lon": 20.896,
+   "status": "proveren",
+   "source": "noviautoprevoz.rs (zvanični sajt, januar 2027)",
+   "zones": [
+    {
+     "name": "Ekstra zona",
+     "sms": "9630",
+     "kind": "sat",
+     "price": "70 din prvi sat, 90 din drugi",
+     "maxMinutes": 120
+    },
+    {
+     "name": "Crvena zona",
+     "sms": "9631",
+     "kind": "sat",
+     "price": "60 din prvi sat, pa 80 din/h",
+     "maxMinutes": 180
+    },
+    {
+     "name": "Zelena zona",
+     "sms": "9632",
+     "kind": "sat",
+     "price": "60 din prvi sat, pa 80 din/h"
+    },
+    {
+     "name": "Dnevna crvena",
+     "sms": "9633",
+     "kind": "dan",
+     "price": "350 din"
+    },
+    {
+     "name": "Dnevna zelena",
+     "sms": "9634",
+     "kind": "dan",
+     "price": "350 din"
+    }
+   ],
+   "hours": "Svakog dana 07–21"
+  },
+  {
+   "name": "Vršac",
+   "lat": 45.117,
+   "lon": 21.303,
+   "status": "nepotvrđen",
+   "source": "cene: vrsaconline.com i novosti.rs, januar 2027; SMS brojevi zona I i II: izvornikod.com (nepotvrđeni)",
+   "zones": [
+    {
+     "name": "I zona",
+     "sms": "8131",
+     "kind": "sat",
+     "price": "55 din/h"
+    },
+    {
+     "name": "II zona",
+     "sms": "8132",
+     "kind": "sat",
+     "price": "45 din/h"
+    },
+    {
+     "name": "Stara zelena pijaca (dnevna)",
+     "sms": "8134",
+     "kind": "dan",
+     "price": "100 din"
+    }
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–14"
+  },
+  {
+   "name": "Zaječar",
+   "lat": 43.904,
+   "lon": 22.264,
+   "status": "proveren",
+   "source": "zajecarparking.co.rs (zvanični sajt, januar 2027); iznosi: radiomagnum.rs i glas-zajecara.com, april 2026",
+   "zones": [
+    {
+     "name": "Zona I (crvena)",
+     "sms": "9191",
+     "kind": "sat",
+     "price": "63 din/h",
+     "maxMinutes": 120
+    },
+    {
+     "name": "Zona II (žuta)",
+     "sms": "9192",
+     "kind": "sat",
+     "price": "50 din/h"
+    },
+    {
+     "name": "Dnevna zona I",
+     "sms": "9194",
+     "kind": "dan",
+     "price": "320 din"
+    },
+    {
+     "name": "Dnevna zona II",
+     "sms": "9193",
+     "kind": "dan",
+     "price": "152 din"
+    }
+   ],
+   "hours": "Radnim danom 07–21, subotom 07–15"
+  },
+  {
    "name": "Zlatibor",
    "lat": 43.729,
    "lon": 19.7005,
    "status": "proveren",
-   "source": "2026 (eparkiranje.com)",
+   "source": "zlatibor.org.rs (Turistička organizacija Zlatibor, januar 2027)",
    "zones": [
     {
      "name": "Ekstra zona",
